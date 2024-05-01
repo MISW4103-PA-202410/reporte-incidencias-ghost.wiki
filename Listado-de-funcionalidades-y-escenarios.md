@@ -24,8 +24,14 @@ Escenarios:
     - Crear tag con una imagen.
     - Crear tag con Meta Data.
 
-4. Editar perfil.
+4. Crear vista.
+    - Crear vista sin color para filtro de usuario admin.
+    - Crear vista con color con fitro de usuario y visibilidad.
+    - Crear vista con filtro de tags.
+
+5. Editar perfil.
     - Cambiar contraseña.
     - Cambiar imagen de cover 8K.
     - Cambiar correo electrónico y nombre.
     - Anclar los perfiles de redes sociales (facebook y X - twitter).
+    - Ver el historial de actividad del usuario.
