@@ -26,6 +26,6 @@ Escenarios:
 
 4. Editar perfil.
 - Cambiar contraseña.
-- Cambiar imagen de perfil 8K.
+- Cambiar imagen de cover 8K.
 - Cambiar correo electrónico y nombre.
 - Anclar los perfiles de redes sociales (facebook y X - twitter).
