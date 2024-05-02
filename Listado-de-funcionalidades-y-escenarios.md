@@ -30,6 +30,12 @@ Escenarios:
       6) Navegar a página principal '/#/dashboard'
 
     - Crear un post y programar su publicación en el futuro (publicar).
+      1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
+      2) Click en 'new post'
+      3) Ingresar título y contenido al post
+      4) Programar Post (10 minutes later)
+      5) Públicar Post
+      6) Navegar a página principal '/#/dashboard'
 
 2. Crear Page.
     - Crear una page con un título y un audio (publicar).
