@@ -71,7 +71,26 @@ Escenarios:
       9) Verificar correcta publicación de la página
 
     - Crear una page básica con una URL definida (slug) (publicar).
+      1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
+      2) Navegar a pages dashboard
+      2) Click en 'new page'
+      3) Ingresar título y contenido a la página
+      4) Abrir configuración de la página
+      5) Ingresar slug en el campo "Page URL"
+      6) Publicar página
+      7) Navegar a página principal '/#/dashboard'
+      8) Verificar correcta publicación de la página
+      9) Verificar correcta navegación al slug
     - Crear una page básica, previsualizarla y dejarla en borrador (draft).
+      1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
+      2) Navegar a pages dashboard
+      2) Click en 'new page'
+      3) Ingresar título y contenido a la página
+      4) Abrir preview de la página
+      5) Cerrar preview
+      6) Guardar como draft
+      8) Verificar correcto guardado de la página
+      9) Verificar correcta estado de la página (estado de Draft)
 
 3. Crear Tag.
     - Crear tag básico.
