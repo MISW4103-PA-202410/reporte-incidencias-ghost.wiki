@@ -9,36 +9,55 @@ Escenarios:
 1. Crear Post.
     - Crear un post básico con título y un párrafo de cuerpo (publicar).
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
-      2) Click en 'new post'
-      3) Ingresar título y contenido al post
-      4) Públicar Post
-      5) Navegar a página principal '/#/dashboard'
+      2) Navegar a post dashboard
+      3) Click en 'new post'
+      4) Ingresar título y contenido al post
+      5) Públicar Post
+      6) Navegar a página principal '/#/dashboard'
+      7) Verificar correcta publicación del post
 
     - Crear un post sin título (publicar).
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
-      2) Click en 'new post'
-      3) Ingresar contenido al post
-      4) Públicar Post
-      5) Navegar a página principal '/#/dashboard'
+      2) Navegar a post dashboard
+      3) Click en 'new post'
+      4) Ingresar contenido al post
+      5) Públicar Post
+      6) Navegar a página principal '/#/dashboard'
+      7) Verificar correcta publicación del post
 
     - Crear un post básico con feature image (publicar).
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
-      2) Click en 'new post'
-      3) Ingresartítulo y contenido al post
-      4) Agregar image feature al post
-      5) Públicar Post
-      6) Navegar a página principal '/#/dashboard'
+      3) Navegar a post dashboard
+      4) Click en 'new post'
+      5) Ingresartítulo y contenido al post
+      6) Agregar image feature al post
+      7) Públicar Post
+      8) Navegar a página principal '/#/dashboard'
+      7) Verificar correcta carga de la iamgen
+      8) Verificar correcta publicación del post
 
     - Crear un post y programar su publicación en el futuro (publicar).
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
-      2) Click en 'new post'
-      3) Ingresar título y contenido al post
-      4) Programar Post (10 minutes later)
-      5) Públicar Post
-      6) Navegar a página principal '/#/dashboard'
+      2) Navegar a post dashboard
+      3) Click en 'new post'
+      4) Ingresar título y contenido al post
+      5) Programar Post (10 minutes later)
+      6) Públicar Post
+      7) Navegar a página principal '/#/dashboard'
+      8) Verificar correcta publicación del post en post programados
 
 2. Crear Page.
     - Crear una page con un título y un audio (publicar).
+      1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
+      2) Navegar a pages dashboard
+      2) Click en 'new page'
+      3) Ingresar título a la página
+      4) Add feature: seleccionar audio
+      5) Subir audio desde el administrador de archivos
+      6) Publicar página
+      7) Navegar a página principal '/#/dashboard'
+      8) Verificar correcta carga del audio
+      9) Verificar correcta publicación de la página
     - Crear una page con un título, un párrafo y un video embebido de YouTube (publicar).
     - Crear una page básica con una URL definida (slug) (publicar).
     - Crear una page básica, previsualizarla y dejarla en borrador (draft).
