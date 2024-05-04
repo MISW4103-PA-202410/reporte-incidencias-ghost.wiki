@@ -59,6 +59,17 @@ Escenarios:
       8) Verificar correcta carga del audio
       9) Verificar correcta publicación de la página
     - Crear una page con un título, un párrafo y un video embebido de YouTube (publicar).
+      1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
+      2) Navegar a pages dashboard
+      2) Click en 'new page'
+      3) Ingresar título y contenido a la página
+      4) Add feature: seleccionar YouTube Video
+      5) Ingresar url de video de YouTube
+      6) Publicar página
+      7) Navegar a página principal '/#/dashboard'
+      8) Verificar correcta carga del audio
+      9) Verificar correcta publicación de la página
+
     - Crear una page básica con una URL definida (slug) (publicar).
     - Crear una page básica, previsualizarla y dejarla en borrador (draft).
 
