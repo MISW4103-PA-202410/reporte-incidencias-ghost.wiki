@@ -94,6 +94,7 @@ Escenarios:
 
 3. Crear Tag.
     - Crear tag básico.
+
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
       2) Navegar al panel de tags.
       3) Crear un nuevo tag.
@@ -102,6 +103,7 @@ Escenarios:
       6) Verificar la creación del tag.
 
     - Crear tag con nombre ya existente.
+
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
       2) Navegar al panel de tags.
       3) Crear un nuevo tag.
@@ -111,6 +113,7 @@ Escenarios:
       7) Verificar que el tag se creo con un indicador en en título que indica duplicado 
 
     - Crear tag con una imagen.
+
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
       2) Navegar al panel de tags.
       3) Crear un nuevo tag.
@@ -120,6 +123,7 @@ Escenarios:
       7) Verificar la creación del tag con la imagen.
 
     - Crear tag con Meta Data.
+
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
       2) Navegar al panel de tags.
       3) Crear un nuevo tag.
@@ -130,6 +134,7 @@ Escenarios:
 
 4. Crear vista.
     - Crear vista sin color para filtro de usuario admin.
+
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la creación de vistas
     3) Opción que le permita crear una nueva vista 
@@ -139,6 +144,7 @@ Escenarios:
     7) Verificar la correcta creación de la vista
 
     - Crear vista con color con fitro de usuario y visibilidad.
+
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la creación de vistas
     3) Opción que le permita crear una nueva vista 
@@ -149,6 +155,7 @@ Escenarios:
     8) Verificar la correcta creación de la vista
 
     - Crear vista con filtro de tags.
+
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la creación de vistas
     3) Opción que le permita crear una nueva vista 
@@ -158,6 +165,7 @@ Escenarios:
 
 5. Editar perfil.
     - Cambiar contraseña.
+
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la configuración de la cuenta o al perfil del usuario.
     3) Buscar la opción de "Cambiar contraseña" o similar.
@@ -168,6 +176,7 @@ Escenarios:
     8) Verificar que la contraseña se haya cambiado correctamente iniciando sesión con la nueva contraseña.
 
     - Cambiar imagen de cover 8K.
+
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la configuración de la cuenta o al perfil del usuario.
     3) Buscar la opción de "Cambiar imagen de portada" o "Editar imagen de portada".
@@ -177,6 +186,7 @@ Escenarios:
     7) Verificar que la nueva imagen de portada se haya cargado correctamente y que se muestre en una resolución de 8K.
 
     - Cambiar correo electrónico y nombre.
+
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la configuración de la cuenta o al perfil del usuario.
     3) Buscar la opción para editar la información de la cuenta o perfil.
@@ -187,6 +197,7 @@ Escenarios:
     8) Verificar que la información de la cuenta se haya actualizado correctamente
 
     - Anclar los perfiles de redes sociales (facebook y X - twitter).
+
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la configuración de la cuenta o al perfil del usuario.
     3) Buscar la opción para editar la información de la cuenta o perfil.
@@ -197,6 +208,7 @@ Escenarios:
     8) Verificar que la información de la cuenta se haya actualizado correctamente
 
     - Ver el historial de actividad del usuario.
+
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la configuración de la cuenta o al perfil del usuario.
     3) Buscar la opción que refiera al historial de actividad
