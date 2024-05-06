@@ -100,6 +100,7 @@ Escenarios:
       4) Ingresar detalles del tag.
       5) Guardar el tag.
       6) Verificar la creación del tag.
+
     - Crear tag con nombre ya existente.
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
       2) Navegar al panel de tags.
@@ -108,6 +109,7 @@ Escenarios:
       5) Guardar el tag.
       6) Verificar la creación del tag
       7) Verificar que el tag se creo con un indicador en en título que indica duplicado 
+
     - Crear tag con una imagen.
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
       2) Navegar al panel de tags.
@@ -116,6 +118,7 @@ Escenarios:
       5) Adjuntar una imagen al tag.
       6) Guardar el tag.
       7) Verificar la creación del tag con la imagen.
+
     - Crear tag con Meta Data.
       1) Log in en ghost administrador, o navegar a página principal '/#/dashboard'
       2) Navegar al panel de tags.
@@ -134,6 +137,7 @@ Escenarios:
     5) Selecciona la configuración relacionada con los usuarios permitidos para la vista. Seleccionar tipo administrador para la vista
     6) Guardar la vista
     7) Verificar la correcta creación de la vista
+
     - Crear vista con color con fitro de usuario y visibilidad.
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la creación de vistas
@@ -143,6 +147,7 @@ Escenarios:
     6) Selecciona la configuración relacionada con la visibilidad
     7) Guardar la vista
     8) Verificar la correcta creación de la vista
+
     - Crear vista con filtro de tags.
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la creación de vistas
@@ -161,6 +166,7 @@ Escenarios:
     6) Confirmar la nueva contraseña ingresándola nuevamente en un campo de confirmación.
     7) Guardar los cambios o confirmar la actualización de la contraseña.
     8) Verificar que la contraseña se haya cambiado correctamente iniciando sesión con la nueva contraseña.
+
     - Cambiar imagen de cover 8K.
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la configuración de la cuenta o al perfil del usuario.
@@ -169,6 +175,7 @@ Escenarios:
     5) Confirmar la selección de la nueva imagen y aplicar la carga
     6) Guardar los cambios realizados en la imagen de portada.
     7) Verificar que la nueva imagen de portada se haya cargado correctamente y que se muestre en una resolución de 8K.
+
     - Cambiar correo electrónico y nombre.
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la configuración de la cuenta o al perfil del usuario.
@@ -178,6 +185,7 @@ Escenarios:
     6) Hacer clic en el campo del nombre y escribir el nuevo nombre que deseas mostrar en tu cuenta.
     7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
     8) Verificar que la información de la cuenta se haya actualizado correctamente
+
     - Anclar los perfiles de redes sociales (facebook y X - twitter).
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la configuración de la cuenta o al perfil del usuario.
@@ -187,6 +195,7 @@ Escenarios:
     6) Hacer clic en el campo para asociar un perfil de X y anclarlo
     7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
     8) Verificar que la información de la cuenta se haya actualizado correctamente
+
     - Ver el historial de actividad del usuario.
     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
     2) Navegar a la configuración de la cuenta o al perfil del usuario.
