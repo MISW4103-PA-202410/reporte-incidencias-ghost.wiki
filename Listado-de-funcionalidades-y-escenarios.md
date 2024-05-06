@@ -135,82 +135,82 @@ Escenarios:
 4. Crear vista.
     - Crear vista sin color para filtro de usuario admin.
 
-    1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-    2) Navegar a la creación de vistas
-    3) Opción que le permita crear una nueva vista 
-    4) Selecciona la configuración relacionada con los colores y la apariencia de la vista, ajustar para que no incluya ningún color.
-    5) Selecciona la configuración relacionada con los usuarios permitidos para la vista. Seleccionar tipo administrador para la vista
-    6) Guardar la vista
-    7) Verificar la correcta creación de la vista
+      1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+      2) Navegar a la creación de vistas
+      3) Opción que le permita crear una nueva vista 
+      4) Selecciona la configuración relacionada con los colores y la apariencia de la vista, ajustar para que no incluya ningún color.
+      5) Selecciona la configuración relacionada con los usuarios permitidos para la vista. Seleccionar tipo administrador para la vista
+      6) Guardar la vista
+      7) Verificar la correcta creación de la vista
 
     - Crear vista con color con fitro de usuario y visibilidad.
 
-    1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-    2) Navegar a la creación de vistas
-    3) Opción que le permita crear una nueva vista 
-    4) Selecciona la configuración relacionada con los colores y la apariencia de la vista. Selecciona un color para la vista.
-    5) Selecciona la configuración relacionada con los usuarios permitidos para la vista. Seleccionar un usuario para la vista
-    6) Selecciona la configuración relacionada con la visibilidad
-    7) Guardar la vista
-    8) Verificar la correcta creación de la vista
+      1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+      2) Navegar a la creación de vistas
+      3) Opción que le permita crear una nueva vista 
+      4) Selecciona la configuración relacionada con los colores y la apariencia de la vista. Selecciona un color para la vista.
+      5) Selecciona la configuración relacionada con los usuarios permitidos para la vista. Seleccionar un usuario para la vista
+      6) Selecciona la configuración relacionada con la visibilidad
+      7) Guardar la vista
+      8) Verificar la correcta creación de la vista
 
     - Crear vista con filtro de tags.
 
-    1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-    2) Navegar a la creación de vistas
-    3) Opción que le permita crear una nueva vista 
-    5) Selecciona la configuración relacionada con los tags asociado a la vista. Seleccionar un tag para la vista
-    7) Guardar la vista
-    8) Verificar la correcta creación de la vista
+      1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+      2) Navegar a la creación de vistas
+      3) Opción que le permita crear una nueva vista 
+      4) Selecciona la configuración relacionada con los tags asociado a la vista. Seleccionar un tag para la vista
+      5) Guardar la vista
+      6) Verificar la correcta creación de la vista
 
 5. Editar perfil.
     - Cambiar contraseña.
 
-    1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-    2) Navegar a la configuración de la cuenta o al perfil del usuario.
-    3) Buscar la opción de "Cambiar contraseña" o similar.
-    4) Introducir la contraseña actual para confirmar la identidad del usuario.
-    5) Ingresar la nueva contraseña deseada en el campo correspondiente.
-    6) Confirmar la nueva contraseña ingresándola nuevamente en un campo de confirmación.
-    7) Guardar los cambios o confirmar la actualización de la contraseña.
-    8) Verificar que la contraseña se haya cambiado correctamente iniciando sesión con la nueva contraseña.
+     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+     2) Navegar a la configuración de la cuenta o al perfil del usuario.
+     3) Buscar la opción de "Cambiar contraseña" o similar.
+     4) Introducir la contraseña actual para confirmar la identidad del usuario.
+     5) Ingresar la nueva contraseña deseada en el campo correspondiente.
+     6) Confirmar la nueva contraseña ingresándola nuevamente en un campo de confirmación.
+     7) Guardar los cambios o confirmar la actualización de la contraseña.
+     8) Verificar que la contraseña se haya cambiado correctamente iniciando sesión con la nueva contraseña.
 
     - Cambiar imagen de cover 8K.
 
-    1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-    2) Navegar a la configuración de la cuenta o al perfil del usuario.
-    3) Buscar la opción de "Cambiar imagen de portada" o "Editar imagen de portada".
-    4) Dentro de esta sección, buscar la opción para cargar una nueva imagen.
-    5) Confirmar la selección de la nueva imagen y aplicar la carga
-    6) Guardar los cambios realizados en la imagen de portada.
-    7) Verificar que la nueva imagen de portada se haya cargado correctamente y que se muestre en una resolución de 8K.
+     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+     2) Navegar a la configuración de la cuenta o al perfil del usuario.
+     3) Buscar la opción de "Cambiar imagen de portada" o "Editar imagen de portada".
+     4) Dentro de esta sección, buscar la opción para cargar una nueva imagen.
+     5) Confirmar la selección de la nueva imagen y aplicar la carga
+     6) Guardar los cambios realizados en la imagen de portada.
+     7) Verificar que la nueva imagen de portada se haya cargado correctamente y que se muestre en una resolución de 8K.
 
     - Cambiar correo electrónico y nombre.
 
-    1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-    2) Navegar a la configuración de la cuenta o al perfil del usuario.
-    3) Buscar la opción para editar la información de la cuenta o perfil.
-    4) Dentro de esta sección, localizar los campos correspondientes al correo electrónico y al nombre.
-    5) Hacer clic en el campo del correo electrónico y escribir la nueva dirección de correo electrónico que deseas utilizar.
-    6) Hacer clic en el campo del nombre y escribir el nuevo nombre que deseas mostrar en tu cuenta.
-    7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
-    8) Verificar que la información de la cuenta se haya actualizado correctamente
+     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+     2) Navegar a la configuración de la cuenta o al perfil del usuario.
+     3) Buscar la opción para editar la información de la cuenta o perfil.
+     4) Dentro de esta sección, localizar los campos correspondientes al correo electrónico y al nombre.
+     5) Hacer clic en el campo del correo electrónico y escribir la nueva dirección de correo electrónico que deseas utilizar.
+     6) Hacer clic en el campo del nombre y escribir el nuevo nombre que deseas mostrar en tu cuenta.
+     7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
+     8) Verificar que la información de la cuenta se haya actualizado correctamente
 
     - Anclar los perfiles de redes sociales (facebook y X - twitter).
 
-    1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-    2) Navegar a la configuración de la cuenta o al perfil del usuario.
-    3) Buscar la opción para editar la información de la cuenta o perfil.
-    4) Dentro de esta sección, localizar los campos correspondientes para anlar perfiles de redes sociales
-    5) Hacer clic en el campo para asociar un perfil de facebook y anclarlo
-    6) Hacer clic en el campo para asociar un perfil de X y anclarlo
-    7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
-    8) Verificar que la información de la cuenta se haya actualizado correctamente
+     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+     2) Navegar a la configuración de la cuenta o al perfil del usuario.
+     3) Buscar la opción para editar la información de la cuenta o perfil.
+     4) Dentro de esta sección, localizar los campos correspondientes para anlar perfiles de redes sociales
+     5) Hacer clic en el campo para asociar un perfil de facebook y anclarlo
+     6) Hacer clic en el campo para asociar un perfil de X y anclarlo
+     7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
+     8) Verificar que la información de la cuenta se haya actualizado correctamente
 
     - Ver el historial de actividad del usuario.
 
-    1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-    2) Navegar a la configuración de la cuenta o al perfil del usuario.
-    3) Buscar la opción que refiera al historial de actividad
-    4) Listar y navegar la actividad de usuario
-    5) Verificar correcto funcionamiento de la aplicacion
+     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+     2) Navegar a la configuración de la cuenta o al perfil del usuario.
+     3) Buscar la opción que refiera al historial de actividad
+     4) Listar y navegar la actividad de usuario
+     5) Verificar correcto funcionamiento de la aplicacion
