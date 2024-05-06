@@ -166,14 +166,14 @@ Escenarios:
 5. Editar perfil.
     - Cambiar contraseña.
 
-     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-     2) Navegar a la configuración de la cuenta o al perfil del usuario.
-     3) Buscar la opción de "Cambiar contraseña" o similar.
-     4) Introducir la contraseña actual para confirmar la identidad del usuario.
-     5) Ingresar la nueva contraseña deseada en el campo correspondiente.
-     6) Confirmar la nueva contraseña ingresándola nuevamente en un campo de confirmación.
-     7) Guardar los cambios o confirmar la actualización de la contraseña.
-     8) Verificar que la contraseña se haya cambiado correctamente iniciando sesión con la nueva contraseña.
+      1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+      2) Navegar a la configuración de la cuenta o al perfil del usuario.
+      3) Buscar la opción de "Cambiar contraseña" o similar.
+      4) Introducir la contraseña actual para confirmar la identidad del usuario.
+      5) Ingresar la nueva contraseña deseada en el campo correspondiente.
+      6) Confirmar la nueva contraseña ingresándola nuevamente en un campo de confirmación.
+      7) Guardar los cambios o confirmar la actualización de la contraseña.
+      8) Verificar que la contraseña se haya cambiado correctamente iniciando sesión con la nueva contraseña.
 
     - Cambiar imagen de cover 8K.
 
