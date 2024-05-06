@@ -177,40 +177,40 @@ Escenarios:
 
     - Cambiar imagen de cover 8K.
 
-     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-     2) Navegar a la configuración de la cuenta o al perfil del usuario.
-     3) Buscar la opción de "Cambiar imagen de portada" o "Editar imagen de portada".
-     4) Dentro de esta sección, buscar la opción para cargar una nueva imagen.
-     5) Confirmar la selección de la nueva imagen y aplicar la carga
-     6) Guardar los cambios realizados en la imagen de portada.
-     7) Verificar que la nueva imagen de portada se haya cargado correctamente y que se muestre en una resolución de 8K.
+      1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+      2) Navegar a la configuración de la cuenta o al perfil del usuario.
+      3) Buscar la opción de "Cambiar imagen de portada" o "Editar imagen de portada".
+      4) Dentro de esta sección, buscar la opción para cargar una nueva imagen.
+      5) Confirmar la selección de la nueva imagen y aplicar la carga
+      6) Guardar los cambios realizados en la imagen de portada.
+      7) Verificar que la nueva imagen de portada se haya cargado correctamente y que se muestre en una resolución de 8K.
 
     - Cambiar correo electrónico y nombre.
 
-     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-     2) Navegar a la configuración de la cuenta o al perfil del usuario.
-     3) Buscar la opción para editar la información de la cuenta o perfil.
-     4) Dentro de esta sección, localizar los campos correspondientes al correo electrónico y al nombre.
-     5) Hacer clic en el campo del correo electrónico y escribir la nueva dirección de correo electrónico que deseas utilizar.
-     6) Hacer clic en el campo del nombre y escribir el nuevo nombre que deseas mostrar en tu cuenta.
-     7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
-     8) Verificar que la información de la cuenta se haya actualizado correctamente
+      1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+      2) Navegar a la configuración de la cuenta o al perfil del usuario.
+      3) Buscar la opción para editar la información de la cuenta o perfil.
+      4) Dentro de esta sección, localizar los campos correspondientes al correo electrónico y al nombre.
+      5) Hacer clic en el campo del correo electrónico y escribir la nueva dirección de correo electrónico que deseas utilizar.
+      6) Hacer clic en el campo del nombre y escribir el nuevo nombre que deseas mostrar en tu cuenta.
+      7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
+      8) Verificar que la información de la cuenta se haya actualizado correctamente
 
     - Anclar los perfiles de redes sociales (facebook y X - twitter).
 
-     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-     2) Navegar a la configuración de la cuenta o al perfil del usuario.
-     3) Buscar la opción para editar la información de la cuenta o perfil.
-     4) Dentro de esta sección, localizar los campos correspondientes para anlar perfiles de redes sociales
-     5) Hacer clic en el campo para asociar un perfil de facebook y anclarlo
-     6) Hacer clic en el campo para asociar un perfil de X y anclarlo
-     7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
-     8) Verificar que la información de la cuenta se haya actualizado correctamente
+      1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+      2) Navegar a la configuración de la cuenta o al perfil del usuario.
+      3) Buscar la opción para editar la información de la cuenta o perfil.
+      4) Dentro de esta sección, localizar los campos correspondientes para anlar perfiles de redes sociales
+      5) Hacer clic en el campo para asociar un perfil de facebook y anclarlo
+      6) Hacer clic en el campo para asociar un perfil de X y anclarlo
+      7) Guardar los cambios o aplicar las actualizaciones a tu perfil.
+      8) Verificar que la información de la cuenta se haya actualizado correctamente
 
     - Ver el historial de actividad del usuario.
 
-     1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
-     2) Navegar a la configuración de la cuenta o al perfil del usuario.
-     3) Buscar la opción que refiera al historial de actividad
-     4) Listar y navegar la actividad de usuario
-     5) Verificar correcto funcionamiento de la aplicacion
+      1) Iniciar sesión en la plataforma o aplicación donde se gestiona la contraseña.
+      2) Navegar a la configuración de la cuenta o al perfil del usuario.
+      3) Buscar la opción que refiera al historial de actividad
+      4) Listar y navegar la actividad de usuario
+      5) Verificar correcto funcionamiento de la aplicacion
