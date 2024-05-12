@@ -9,5 +9,7 @@ Welcome to the reporte-incidencias-ghost wiki!
 
 ## Semana 6
 [Funcionalidades Regresión Visual](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/wiki/Funcionalidades-Pruebas-de-Regresi%C3%B3n-Visual)
+
 [Pros y Contras Backstop](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/wiki/Pros-y-Contras-Backstop)
+
 [Pros y Contras Resemble](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/wiki/Pros-y-Contras-Resemble)
