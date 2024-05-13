@@ -13,3 +13,5 @@ Welcome to the reporte-incidencias-ghost wiki!
 [Pros y Contras Backstop](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/wiki/Pros-y-Contras-Backstop)
 
 [Pros y Contras Resemble](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/wiki/Pros-y-Contras-Resemble)
+
+[Incidencias](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/wiki/Incidencias-Visuales)
