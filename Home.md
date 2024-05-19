@@ -17,3 +17,6 @@ Welcome to the reporte-incidencias-ghost wiki!
 [Incidencias](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/wiki/Incidencias-Visuales)
 
 [Video Pruebas Regresión Visual](https://www.youtube.com/watch?v=dhyRF_tk8p4)
+## Semana 7
+[Descripción estrategias](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/wiki/Descripcion-estrategias)
+[Incidencias](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/wiki/Incidencias-Pool-datos)
