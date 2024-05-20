@@ -66,3 +66,37 @@
 | 28     | Crear una page básica, ingreso un título invalido y previsualizo la página  | Faker                  |
 | 29     | Crear una page con y reescribir con un título de mas de 255 e intentar publicar | Faker                  |
 | 30     | Crear una page en draft y actualizar su visualización                       | Dinamic Data Pool      |
+
+# Estrategia creación Posts
+| Número | Descripción | Estrategia |
+|--------|-------------|------------|
+| 1 | Crear post con una url random | Faker - Random |
+| 2 | Crear post con una opción aleatoria de privacidad del post | Faker - Random |
+| 3 | Crear post con una descripción aleatorio | Faker - Random |
+| 4 | Crear post con un título generado aleatoriamente | Faker - Random |
+| 5 | Crear post con un título y una descripción generadas aleatoriamente | Faker - Random |
+| 6 | Crear post con una imagen aleatoria dentro un set de imágenes definidas | Dinamic Data Pool |
+| 7 | Publicar un post y luego eliminarlo | Pool de datos a priori |
+| 8 | Crear post con una url numérica | Faker - Random |
+| 9 | Crear post con una url alfanumérica | Faker - Random |
+| 10 | Crear post con caracteres especiales | Faker - Random |
+| 11 | Crear post con una url con espacios en blanco | Faker - Random |
+| 12 | Crear post con una imagen invalida | Pool de datos a priori |
+| 13 | Crear post con un título y un archivo .csv | Pool de datos a priori |
+| 14 | Crear post con un título y un audio de tipo mp3 | Pool de datos a priori |
+| 15 | Crear post con un título y un audio de tipo aac | Pool de datos a priori |
+| 16 | Crear post con un título y un audio de tipo ogg | Pool de datos a priori |
+| 17 | Crear post con un título y un audio de tipo wav | Pool de datos a priori |
+| 18 | Crear post con un título y una descripción de más de 500 palabras generadas aleatoriamente | Faker - Random |
+| 19 | Crear post con un extracto de únicamente caracteres especiales | Faker - Random |
+| 20 | Crear post con un extracto de únicamente vacíos | Faker - Random |
+| 21 | Intentar crear un post con un extracto de más de 300 caracteres | Faker - Random |
+| 22 | Crear post destacado | Pool de datos a priori |
+| 23 | Crear post con un título y agrego un número random de divisores | Faker - Random |
+| 24 | Crear post | Pool de datos a priori |
+| 25 | Crear post sin título | Pool de datos a priori |
+| 26 | Crear post con una imagen | Pool de datos a priori |
+| 27 | Crear post programado | Pool de datos a priori |
+| 28 | Crear post con una url random | Pool de datos a priori |
+| 29 | Crear post con una opción aleatoria de privacidad del post | Pool de datos a priori |
+| 30 | Crear post con un extracto aleatorio | Pool de datos a priori |
