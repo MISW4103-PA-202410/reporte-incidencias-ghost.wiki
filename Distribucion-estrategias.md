@@ -32,3 +32,37 @@
 | 28 | Crear tag con nombre repetido | Pool de datos a priori |
 | 29 | Crear tag con metadata completo | Pool de datos a priori |
 | 30 | Crear tag con URL canónica en metadata inválida | Pool de datos a priori |
+
+# Estrategias de Pruebas para la Creación de Pages
+| Número | Descripción                                                                 | Estrategia             |
+|--------|-----------------------------------------------------------------------------|------------------------|
+| 1      | Crear una page con un título y un audio con archivo .mp3                    | Dinamic Data Pool      |
+| 2      | Crear una page con un título, un párrafo y un video embebido de YouTube     | Data Pool              |
+| 3      | Crear una page básica con una URL definida (slug)                           | Dinamic Data Pool      |
+| 4      | Crear una page básica, previsualizarla y dejarla en borrador                | Dinamic Data Pool      |
+| 5      | Crear una page con un título, un párrafo y un video embebido de YouTube usando una cadena alfanumerica aleatoria | Data Pool              |
+| 6      | Crear una page con un título, un párrafo y un video embebido de YouTube usando un link incompleto | Data Pool              |
+| 7      | Crear una page con un título, un párrafo y un video embebido de YouTube usando un link de la página principal de YT | Data Pool              |
+| 8      | Crear una page con un título, un párrafo y un video embebido de YouTube usando un link aleatorio | Data Pool              |
+| 9      | Crear una page con un título, un párrafo y un video embebido de YouTube usando una cadena vacía | Data Pool              |
+| 10     | Crear una page con un título, un párrafo y un video embebido de YouTube usando un link de video de FaceBook | Data Pool              |
+| 11     | Crear una page con un título, un párrafo básico                             | Data Pool              |
+| 12     | Crear una page con un título de mas de 255                                  | Data Pool              |
+| 13     | Crear una page con un título sencillo y luego reescribir con de mas de 255 caracteres | Data Pool              |
+| 14     | Crear una page con un título y un audio con archivo .csv                    | Dinamic Data Pool      |
+| 15     | Crear una page con un título y un audio con archivo .mp4                    | Dinamic Data Pool      |
+| 16     | Crear una page con un título y un audio con archivo .wav                    | Dinamic Data Pool      |
+| 17     | Crear una page con un título y un audio con archivo .ogg                    | Dinamic Data Pool      |
+| 18     | Crear una page con un título y un audio con archivo inesxistene .mp3        | Dinamic Data Pool      |
+| 19     | Crear una page con un título y un audio con archivo inesxistene .mp3        | Dinamic Data Pool      |
+| 20     | Crear una page básica con una URL definida (slug) con caracteres especiales | Dinamic Data Pool      |
+| 21     | Crear una page básica con una URL definida (slug) con caracteres especiales y cotidianos | Dinamic Data Pool      |
+| 22     | Crear una page básica con una URL definida (slug) con una oracións          | Faker                  |
+| 23     | Crear una page básica con una URL definida (slug) con 100 caracteres        | Faker                  |
+| 24     | Crear una page básica con una URL definida (slug) con 150 caracteres        | Faker                  |
+| 25     | Crear una page básica con una URL definida (slug) con palabra reservada     | Dinamic Data Pool      |
+| 26     | Crear una page básica, previsualizarla y publicarla                         | Dinamic Data Pool      |
+| 27     | Crear una page básica, previsualizarla y ver el título en la previsualizacion | Dinamic Data Pool      |
+| 28     | Crear una page básica, ingreso un título invalido y previsualizo la página  | Faker                  |
+| 29     | Crear una page con y reescribir con un título de mas de 255 e intentar publicar | Faker                  |
+| 30     | Crear una page en draft y actualizar su visualización                       | Dinamic Data Pool      |
