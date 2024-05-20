@@ -100,3 +100,37 @@
 | 28 | Crear post con una url random | Pool de datos a priori |
 | 29 | Crear post con una opción aleatoria de privacidad del post | Pool de datos a priori |
 | 30 | Crear post con un extracto aleatorio | Pool de datos a priori |
+
+# Estrategia editar perfil
+| Número | Descripción | Estrategia |
+|--------|-------------|------------|
+| 1 | Cambiar contraseña - válido | Pool de datos a priori |
+| 2 | Cambiar contraseña - Contraseña muy corta | Pool de datos a priori |
+| 3 | Cambiar contraseña - Contraseña con solo caracteres especiales | Pool de datos a priori |
+| 4 | Cambiar contraseña - Contraseña solo números | Pool de datos a priori |
+| 5 | Cambiar contraseña - Contraseña solo letras | Pool de datos a priori |
+| 6 | Cambiar contraseña - Contraseña muy larga | Pool de datos a priori |
+| 7 | Cambiar contraseña - Contraseña con espacios | Pool de datos a priori |
+| 8 | Cambiar correo electrónico - válido | Pool a priori |
+| 9 | Cambiar correo electrónico - válido | Faker - Random |
+| 10 | Cambiar correo electrónico - inválido sin punto al final | Pool a priori |
+| 11 | Cambiar correo electrónico - inválido sin final | Pool a priori |
+| 12 | Cambiar correo electrónico - inválido sin usuario | Pool a priori |
+| 13 | Cambiar correo electrónico - inválido con 2 @ | Pool a priori |
+| 14 | Cambiar nombre - válido | Pool a priori |
+| 15 | Cambiar nombre - válido | Faker - Random |
+| 16 | Cambiar nombre - inválido con solo caracteres especiales | Pool a priori |
+| 17 | Cambiar nombre - inválido con solo números | Pool a priori |
+| 18 | Cambiar nombre - inválido con correo como nombre | Pool a priori |
+| 19 | Cambiar usuario de facebook - válido | Pool a priori |
+| 20 | Cambiar usuario de facebook - válido | Faker - Random |
+| 21 | Cambiar usuario de facebook - inválido con caracteres especiales | Pool a priori |
+| 22 | Cambiar usuario de facebook - inválido con url como usuario | Pool a priori |
+| 23 | Cambiar usuario de facebook - inválido con espacios en el usuario | Pool a priori |
+| 24 | Cambiar usuario de facebook - inválido con usuario muy largo | Pool a priori |
+| 25 | Cambiar usuario de twitter - válido | Pool a priori |
+| 26 | Cambiar usuario de twitter - válido | Faker - Random |
+| 27 | Cambiar usuario de twitter - inválido con caracteres especiales | Pool a priori |
+| 28 | Cambiar usuario de twitter - inválido con url como usuario | Pool a priori |
+| 29 | Cambiar usuario de twitter - inválido con espacios en el usuario | Pool a priori |
+| 30 | Cambiar usuario de twitter - inválido con usuario muy largo | Pool a priori |
