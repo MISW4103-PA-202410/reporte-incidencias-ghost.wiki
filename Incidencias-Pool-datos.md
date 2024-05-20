@@ -7,3 +7,5 @@
 4. [Tag X description invalido no informa error](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/issues/27)
 
 5. [Tag Facebook description invalido no informa error](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/issues/28)
+
+6. [Slug Caracteres Especiales](https://github.com/MISW4103-PA-202410/reporte-incidencias-ghost/issues/26)
